@@ -1,23 +1,26 @@
 # Project_UTS_Motor_Chopper
 Project pengganti UTS
 
-2. Latar Belakang
+Latar Belakang
 Motor chopper adalah motor modifikasi dengan ciri khas rangka panjang, garpu depan memanjang, dan tampilan yang dibuat sesuai selera pemiliknya. Karena banyak bagian yang diubah, seperti mesin, knalpot, velg, dan jok, pemilik motor chopper biasanya menghadapi beberapa masalah praktis.
 •	Konsumsi BBM tidak menentu. Perubahan mesin dan bobot membuat konsumsi bahan bakar sulit diperkirakan, sehingga perlu dihitung dalam km per liter dan biaya per km.
 •	Kecepatan berkendara perlu dipantau. Motor modifikasi umumnya kurang stabil pada kecepatan tinggi, sehingga data kecepatan perlu dianalisis agar tetap aman.
 •	Biaya modifikasi mudah membengkak. Komponen dibeli satu per satu, sehingga total biaya perlu dihitung dan dibandingkan dengan anggaran.
 
 Untuk membantu menyelesaikan masalah tersebut, dibuat program console berbasis menu menggunakan bahasa Java. Program menghitung performa BBM, menganalisis data kecepatan, dan mengestimasi biaya modifikasi berdasarkan input pengguna. Proyek ini juga menjadi sarana menerapkan konsep algoritma pemrograman: algoritma, flowchart, input-output, operator, percabangan, perulangan, fungsi, dan validasi input.
-3. Rumusan Masalah
+
+Rumusan Masalah
 •	Bagaimana menghitung konsumsi BBM (km/L), biaya BBM, dan jarak tempuh satu tangki motor chopper?
 •	Bagaimana menganalisis sekumpulan data kecepatan untuk mengetahui nilai minimum, maksimum, rata-rata, dan status keselamatan?
 •	Bagaimana menghitung total biaya modifikasi dan membandingkannya dengan anggaran yang tersedia?
 •	Bagaimana membuat program yang menangani input tidak valid dan dapat digunakan berulang melalui menu?
-4. Tujuan
+
+Tujuan
 •	Membuat program console berbahasa Java untuk menghitung performa BBM, menganalisis kecepatan, dan mengestimasi biaya modifikasi motor chopper.
 •	Menerapkan algoritma, pseudocode, flowchart, percabangan, perulangan, fungsi, dan validasi input.
 •	Menguji program menggunakan beberapa skenario, termasuk input tidak valid.
-5. Analisis Kebutuhan
+
+Analisis Kebutuhan
 a. Data masukan
 •	Pilihan menu (bilangan bulat 1 - 5).
 •	Menu 1: jarak tempuh (km), BBM terpakai (liter), harga BBM per liter (Rp), kapasitas tangki (liter).
@@ -46,7 +49,7 @@ Kecepatan	PELAN	< 40 km/jam
 Kecepatan	SEDANG	40 - 80 km/jam
 Kecepatan	KENCANG	> 80 km/jam
  
-6. Perancangan Algoritma
+Perancangan Algoritma
 a. Algoritma
 1.	Mulai.
 2.	Tampilkan menu utama (1-5), lalu baca pilihan.
@@ -58,7 +61,8 @@ a. Algoritma
 8.	Jika pilihan di luar 1-5: tampilkan pesan error.
 9.	Jika pilihan bukan 5: tekan Enter, kembali ke langkah 2.
 10.	Selesai.
-b. Pseudocode
+
+Pseudocode
 ALGORITMA Main
   ULANGI
     TAMPILKAN menu utama
@@ -108,5 +112,6 @@ PROSEDUR MenuBiayaModifikasi
   AKHIR SELAMA
   BACA anggaran
   JIKA anggaran >= total MAKA "CUKUP, sisa" JIKA TIDAK "KURANG"
+
 c. Flowchart
 <img width="688" height="795" alt="image" src="https://github.com/user-attachments/assets/561b97f3-3238-4efe-92d8-5bff26f30884" />
