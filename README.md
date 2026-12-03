@@ -114,4 +114,5 @@ PROSEDUR MenuBiayaModifikasi
   JIKA anggaran >= total MAKA "CUKUP, sisa" JIKA TIDAK "KURANG"
 
 c. Flowchart
+
 <img width="688" height="795" alt="image" src="https://github.com/user-attachments/assets/561b97f3-3238-4efe-92d8-5bff26f30884" />
